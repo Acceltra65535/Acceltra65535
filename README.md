@@ -1,4 +1,4 @@
-<img width="750" height="500" alt="crt" src="https://github.com/user-attachments/assets/54055a7d-d55a-4374-9000-74b64d104d0d" />
+<img width="800" height="520" alt="crt" src="https://github.com/user-attachments/assets/54055a7d-d55a-4374-9000-74b64d104d0d" />
 <br>
 <br>
 A CS UG student, computer engineer, and researcher focusing on high-performance computing and accelerating science.

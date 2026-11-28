@@ -1,6 +1,7 @@
 <img width="750" height="500" alt="crt" src="https://github.com/user-attachments/assets/54055a7d-d55a-4374-9000-74b64d104d0d" />
-
-
+<br>
+<br>
+<br>
 A CS UG student, computer engineer, and researcher focusing on high-performance computing and accelerating science.
 
 I specialize in building systems software, with a particular focus on cloud computing. I also enjoy developing full-stack apps with TypeScript and React, and I have a strong interest in computer networks.

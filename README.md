@@ -7,6 +7,7 @@ I specialize in building systems software, with a particular focus on cloud comp
 
 Documenting the Internet!
 
+  ___   _      ___   _      ___   _      ___   _      ___   _
  [(_)] |=|    [(_)] |=|    [(_)] |=|    [(_)] |=|    [(_)] |=|
   '-`  |_|     '-`  |_|     '-`  |_|     '-`  |_|     '-`  |_|
  /mmm/  /     /mmm/  /     /mmm/  /     /mmm/  /     /mmm/  /
@@ -16,4 +17,3 @@ Documenting the Internet!
                         [(_)] |=|    [(_)] |=|    [(_)] |=|
                          '-`  |_|     '-`  |_|     '-`  |_|
                         /mmm/        /mmm/        /mmm/
-

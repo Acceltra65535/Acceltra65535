@@ -7,7 +7,7 @@ A CS UG student, computer engineer, and researcher focusing on high-performance 
 I specialize in building systems software, with a particular focus on cloud computing. I also enjoy developing full-stack apps with TypeScript and React, and I have a strong interest in computer networks.
 <br>
 <br>
-Documenting the Internet!!!
+Documenting the Internet 高性能ですから!!!
 
 <pre align="center">
   ___   _      ___   _      ___   _      ___   _      ___   _
